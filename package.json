@@ -1,0 +1,22 @@
+{
+  "name": "coming-soon",
+  "version": "1.0.0",
+  "description": "Coming Soon Page with Particles and Countdown",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "next lint",
+    "prod": "next build && next start"
+  },
+  "private": true,
+  "dependencies": {
+    "next": "^16.1.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.2",
+    "eslint-config-next": "^16.1.1"
+  }
+}
